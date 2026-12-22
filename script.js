@@ -49,7 +49,8 @@ function renderMatches(data) {
             formatNumber(match.drawValue),
             formatNumber(match.awayValue),
             match.betType,
-            formatNumber(match.value)
+            formatNumber(match.value),
+            match.result ?? "-"
         ];
 
         values.forEach(value => {
