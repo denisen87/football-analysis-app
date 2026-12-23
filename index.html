@@ -48,6 +48,53 @@
     <tbody id="matchTable">
     </tbody>
 </table>
+    <hr>
+
+<section id="statisticsSection">
+
+    <h2>Historisk lagstatistikk</h2>
+
+    <input type="search"
+           id="teamSearch"
+           placeholder="Søk etter lag">
+
+    <button onclick="searchTeamStatistics()">
+        Søk
+    </button>
+
+    <p id="statisticsCount"></p>
+
+    <div style="overflow-x: auto;">
+
+        <table border="1">
+
+            <thead>
+                <tr>
+                    <th>Dato</th>
+                    <th>Liga</th>
+                    <th>Hjemmelag</th>
+                    <th>Bortelag</th>
+                    <th>Resultat</th>
+                    <th>xG</th>
+                    <th>Skudd</th>
+                    <th>Skudd på mål</th>
+                    <th>Cornere</th>
+                    <th>Ballbesittelse</th>
+                    <th>Gule kort</th>
+                    <th>Røde kort</th>
+                    <th>Frispark begått</th>
+                </tr>
+            </thead>
+
+            <tbody id="statisticsTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<script src="./statistics.js"></script>
 
 <script src="./script.js"></script>
 
