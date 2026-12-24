@@ -15,13 +15,14 @@
 <body>
 
 <h1>Football Analysis</h1>
-<h2>Kampanalyser</h2>
 <nav>
     <button id="upcomingBtn">Kommende kamper</button>
     <button id="historyBtn">Historikk</button>
     <button id="allBtn">Alle kamper</button>
+    <button id="statisticsBtn">Lagstatistikk</button>
 </nav>
-
+<section id="matchesSection">
+    <h2>Kampanalyser</h2>
 <p id="matchCount"></p>
 <table border="1">
     <thead>
@@ -48,9 +49,10 @@
     <tbody id="matchTable">
     </tbody>
 </table>
-    <hr>
+    </section>
+    
 
-<section id="statisticsSection">
+<section id="statisticsSection" hidden>
 
     <h2>Historisk lagstatistikk</h2>
 
