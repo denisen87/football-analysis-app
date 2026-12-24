@@ -103,3 +103,25 @@ function formatStatValue(value) {
 
     return value;
 }
+
+function showStatisticsView() {
+    document.getElementById("matchesSection").hidden = true;
+    document.getElementById("statisticsSection").hidden = false;
+}
+
+function showMatchesView() {
+    document.getElementById("matchesSection").hidden = false;
+    document.getElementById("statisticsSection").hidden = true;
+}
+
+document.getElementById("statisticsBtn")
+    .addEventListener("click", showStatisticsView);
+
+document.getElementById("upcomingBtn")
+    .addEventListener("click", showMatchesView);
+
+document.getElementById("historyBtn")
+    .addEventListener("click", showMatchesView);
+
+document.getElementById("allBtn")
+    .addEventListener("click", showMatchesView);
