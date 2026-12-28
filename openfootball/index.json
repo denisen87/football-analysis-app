@@ -1,0 +1,1322 @@
+[
+  {
+    "season": "2026-27",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2026-27/de.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2026-27/en.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2026-27/en.2.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2026-27/es.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "fr.1.json",
+    "count": 306,
+    "path": "openfootball/2026-27/fr.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2026-27/it.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2026-27/nl.1.json"
+  },
+  {
+    "season": "2026-27",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2026-27/pt.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "at.1-full.json",
+    "count": 195,
+    "path": "openfootball/2025-26/at.1-full.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "at.1.json",
+    "count": 132,
+    "path": "openfootball/2025-26/at.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "at.2.json",
+    "count": 240,
+    "path": "openfootball/2025-26/at.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "be.1.json",
+    "count": 240,
+    "path": "openfootball/2025-26/be.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "de.1-full.json",
+    "count": 306,
+    "path": "openfootball/2025-26/de.1-full.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2025-26/de.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2025-26/de.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "en.1-full.json",
+    "count": 380,
+    "path": "openfootball/2025-26/en.1-full.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2025-26/en.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "en.2.json",
+    "count": 557,
+    "path": "openfootball/2025-26/en.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2025-26/en.3.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2025-26/en.4.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2025-26/es.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2025-26/es.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "fr.1.json",
+    "count": 306,
+    "path": "openfootball/2025-26/fr.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "fr.2.json",
+    "count": 306,
+    "path": "openfootball/2025-26/fr.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "gr.1.json",
+    "count": 182,
+    "path": "openfootball/2025-26/gr.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2025-26/it.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "it.2.json",
+    "count": 380,
+    "path": "openfootball/2025-26/it.2.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2025-26/nl.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2025-26/pt.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "sco.1.json",
+    "count": 198,
+    "path": "openfootball/2025-26/sco.1.json"
+  },
+  {
+    "season": "2025-26",
+    "file": "tr.1.json",
+    "count": 306,
+    "path": "openfootball/2025-26/tr.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2024-25/at.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "at.2.json",
+    "count": 240,
+    "path": "openfootball/2024-25/at.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "be.1.json",
+    "count": 313,
+    "path": "openfootball/2024-25/be.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2024-25/de.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2024-25/de.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2024-25/en.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "en.2.json",
+    "count": 557,
+    "path": "openfootball/2024-25/en.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2024-25/en.3.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2024-25/en.4.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2024-25/es.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2024-25/es.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "fr.1.json",
+    "count": 306,
+    "path": "openfootball/2024-25/fr.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "fr.2.json",
+    "count": 306,
+    "path": "openfootball/2024-25/fr.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "gr.1.json",
+    "count": 236,
+    "path": "openfootball/2024-25/gr.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2024-25/it.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "it.2.json",
+    "count": 390,
+    "path": "openfootball/2024-25/it.2.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2024-25/nl.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2024-25/pt.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "sco.1.json",
+    "count": 228,
+    "path": "openfootball/2024-25/sco.1.json"
+  },
+  {
+    "season": "2024-25",
+    "file": "tr.1.json",
+    "count": 342,
+    "path": "openfootball/2024-25/tr.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2023-24/at.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2023-24/de.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2023-24/de.2.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2023-24/en.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "en.2.json",
+    "count": 557,
+    "path": "openfootball/2023-24/en.2.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2023-24/es.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "fr.1.json",
+    "count": 306,
+    "path": "openfootball/2023-24/fr.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2023-24/it.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2023-24/nl.1.json"
+  },
+  {
+    "season": "2023-24",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2023-24/pt.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2022-23/at.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2022-23/de.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2022-23/de.2.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2022-23/en.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "en.2.json",
+    "count": 557,
+    "path": "openfootball/2022-23/en.2.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2022-23/es.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2022-23/fr.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2022-23/it.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2022-23/nl.1.json"
+  },
+  {
+    "season": "2022-23",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2022-23/pt.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2021-22/at.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2021-22/de.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2021-22/de.2.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2021-22/en.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "en.2.json",
+    "count": 557,
+    "path": "openfootball/2021-22/en.2.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2021-22/es.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2021-22/fr.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2021-22/it.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2021-22/nl.1.json"
+  },
+  {
+    "season": "2021-22",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2021-22/pt.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2020-21/at.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "at.2.json",
+    "count": 240,
+    "path": "openfootball/2020-21/at.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "be.1.json",
+    "count": 330,
+    "path": "openfootball/2020-21/be.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2020-21/de.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2020-21/de.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2020-21/en.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2020-21/en.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2020-21/en.3.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2020-21/en.4.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2020-21/es.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2020-21/es.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2020-21/fr.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2020-21/fr.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "gr.1.json",
+    "count": 240,
+    "path": "openfootball/2020-21/gr.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2020-21/it.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "it.2.json",
+    "count": 388,
+    "path": "openfootball/2020-21/it.2.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2020-21/nl.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2020-21/pt.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "sco.1.json",
+    "count": 198,
+    "path": "openfootball/2020-21/sco.1.json"
+  },
+  {
+    "season": "2020-21",
+    "file": "tr.1.json",
+    "count": 420,
+    "path": "openfootball/2020-21/tr.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2019-20/at.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "at.2.json",
+    "count": 240,
+    "path": "openfootball/2019-20/at.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "be.1.json",
+    "count": 240,
+    "path": "openfootball/2019-20/be.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2019-20/de.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2019-20/de.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2019-20/en.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2019-20/en.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "en.3.json",
+    "count": 506,
+    "path": "openfootball/2019-20/en.3.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2019-20/en.4.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2019-20/es.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2019-20/es.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2019-20/fr.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2019-20/fr.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "gr.1.json",
+    "count": 240,
+    "path": "openfootball/2019-20/gr.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2019-20/it.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "it.2.json",
+    "count": 390,
+    "path": "openfootball/2019-20/it.2.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2019-20/nl.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2019-20/pt.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "sco.1.json",
+    "count": 198,
+    "path": "openfootball/2019-20/sco.1.json"
+  },
+  {
+    "season": "2019-20",
+    "file": "tr.1.json",
+    "count": 306,
+    "path": "openfootball/2019-20/tr.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "at.1.json",
+    "count": 195,
+    "path": "openfootball/2018-19/at.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "at.2.json",
+    "count": 240,
+    "path": "openfootball/2018-19/at.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "be.1.json",
+    "count": 270,
+    "path": "openfootball/2018-19/be.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2018-19/de.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2018-19/de.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2018-19/en.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2018-19/en.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2018-19/en.3.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2018-19/en.4.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2018-19/es.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2018-19/es.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2018-19/fr.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2018-19/fr.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "gr.1.json",
+    "count": 240,
+    "path": "openfootball/2018-19/gr.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2018-19/it.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "it.2.json",
+    "count": 352,
+    "path": "openfootball/2018-19/it.2.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "nl.1.json",
+    "count": 306,
+    "path": "openfootball/2018-19/nl.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "pt.1.json",
+    "count": 306,
+    "path": "openfootball/2018-19/pt.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "sco.1.json",
+    "count": 198,
+    "path": "openfootball/2018-19/sco.1.json"
+  },
+  {
+    "season": "2018-19",
+    "file": "tr.1.json",
+    "count": 306,
+    "path": "openfootball/2018-19/tr.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2017-18/at.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2017-18/at.2.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2017-18/de.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2017-18/de.2.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2017-18/en.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2017-18/es.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2017-18/es.2.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2017-18/fr.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2017-18/fr.2.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2017-18/it.1.json"
+  },
+  {
+    "season": "2017-18",
+    "file": "it.2.json",
+    "count": 472,
+    "path": "openfootball/2017-18/it.2.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2016-17/at.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2016-17/at.2.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2016-17/de.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2016-17/de.2.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2016-17/en.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2016-17/es.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2016-17/es.2.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2016-17/fr.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2016-17/fr.2.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2016-17/it.1.json"
+  },
+  {
+    "season": "2016-17",
+    "file": "it.2.json",
+    "count": 470,
+    "path": "openfootball/2016-17/it.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2015-16/at.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2015-16/at.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2015-16/de.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2015-16/de.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2015-16/en.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2015-16/en.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2015-16/en.3.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2015-16/en.4.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2015-16/es.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2015-16/es.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2015-16/fr.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2015-16/fr.2.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2015-16/it.1.json"
+  },
+  {
+    "season": "2015-16",
+    "file": "it.2.json",
+    "count": 472,
+    "path": "openfootball/2015-16/it.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2014-15/at.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2014-15/at.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2014-15/de.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2014-15/de.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2014-15/en.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2014-15/en.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2014-15/en.3.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2014-15/en.4.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2014-15/es.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2014-15/es.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "fr.1.json",
+    "count": 380,
+    "path": "openfootball/2014-15/fr.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "fr.2.json",
+    "count": 380,
+    "path": "openfootball/2014-15/fr.2.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2014-15/it.1.json"
+  },
+  {
+    "season": "2014-15",
+    "file": "it.2.json",
+    "count": 472,
+    "path": "openfootball/2014-15/it.2.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2013-14/at.1.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2013-14/at.2.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2013-14/de.1.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2013-14/de.2.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2013-14/en.1.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2013-14/en.2.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2013-14/en.3.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2013-14/en.4.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2013-14/es.1.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2013-14/es.2.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "it.1.json",
+    "count": 380,
+    "path": "openfootball/2013-14/it.1.json"
+  },
+  {
+    "season": "2013-14",
+    "file": "it.2.json",
+    "count": 472,
+    "path": "openfootball/2013-14/it.2.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2012-13/at.1.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2012-13/at.2.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2012-13/de.1.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "de.2.json",
+    "count": 306,
+    "path": "openfootball/2012-13/de.2.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2012-13/en.1.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2012-13/en.2.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2012-13/en.3.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2012-13/en.4.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "es.1.json",
+    "count": 380,
+    "path": "openfootball/2012-13/es.1.json"
+  },
+  {
+    "season": "2012-13",
+    "file": "es.2.json",
+    "count": 462,
+    "path": "openfootball/2012-13/es.2.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "at.1.json",
+    "count": 180,
+    "path": "openfootball/2011-12/at.1.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "at.2.json",
+    "count": 180,
+    "path": "openfootball/2011-12/at.2.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "de.1.json",
+    "count": 306,
+    "path": "openfootball/2011-12/de.1.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "en.1.json",
+    "count": 380,
+    "path": "openfootball/2011-12/en.1.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "en.2.json",
+    "count": 552,
+    "path": "openfootball/2011-12/en.2.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "en.3.json",
+    "count": 552,
+    "path": "openfootball/2011-12/en.3.json"
+  },
+  {
+    "season": "2011-12",
+    "file": "en.4.json",
+    "count": 552,
+    "path": "openfootball/2011-12/en.4.json"
+  }
+]
