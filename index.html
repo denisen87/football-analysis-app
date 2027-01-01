@@ -109,6 +109,31 @@
         navigator.serviceWorker.register("./service-worker.js");
     }
 </script>
+<div id="cookieBanner" hidden>
+    <h3>Besøksstatistikk</h3>
 
+    <p>
+        Vi bruker Google Analytics og informasjonskapsler
+        for å måle besøk, bruk av appen og hvor mange
+        brukere som kommer tilbake.
+        Du kan bruke appen uten å godta dette.
+    </p>
+
+    <button onclick="setAnalyticsConsent(true)">
+        Godta statistikk
+    </button>
+
+    <button onclick="setAnalyticsConsent(false)">
+        Avslå
+    </button>
+</div>
+
+<footer>
+    <button onclick="document.getElementById('cookieBanner').hidden = false">
+        Personverninnstillinger
+    </button>
+</footer>
+
+<script src="./analytics.js"></script>
 </body>
 </html>
